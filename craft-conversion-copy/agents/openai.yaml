@@ -1,0 +1,4 @@
+interface:
+  display_name: "Craft Conversion Copy"
+  short_description: "Research-led copywriting and campaign audits"
+  default_prompt: "Use $craft-conversion-copy to write persuasive, evidence-aware copy for my offer and channel."
