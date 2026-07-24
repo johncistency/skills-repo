@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Sequence"
+  short_description: "Plan and write complete email campaigns"
+  default_prompt: "Use $email-sequence to create a ready-to-send email campaign for my audience and offer."

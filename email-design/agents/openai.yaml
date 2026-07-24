@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Design"
+  short_description: "Responsive, cross-client HTML email design"
+  default_prompt: "Use $email-design to create a responsive HTML email template that matches my brand and email platform."

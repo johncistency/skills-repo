@@ -1,34 +1,47 @@
-# Craft Conversion Copy
+# AI Marketing Skills
 
-An installable AI skill for writing, adapting, teaching, and auditing persuasive copy with research-led direct-response principles and current channel standards.
+A public collection of installable AI skills for conversion copywriting, HTML email design, and email campaign sequencing.
 
-The skill supports landing pages, sales pages, emails, ads, social posts, video and audio scripts, product pages, print, direct mail, out-of-home, SMS, push notifications, and press releases. It separates verified facts from unsupported claims, adapts campaigns to the chosen medium, and finishes substantive work with a practical quality checklist.
+Each skill is self-contained and includes a valid `SKILL.md` plus Codex interface metadata. Install only the skill you need, or install all three as a complementary marketing toolkit.
 
-## What it does
+## Included skills
 
-- Defines the audience, offer, conversion objective, medium, and primary action.
-- Separates verified facts, claims that need proof, and voice-only language.
-- Selects a suitable persuasive structure without exposing a rigid formula.
-- Produces finished copy before supporting analysis.
-- Adapts one campaign across different channels instead of merely shortening it.
-- Audits the result against durable copywriting principles.
-- Checks current official platform, accessibility, disclosure, and regulatory standards when browsing is available.
-- Flags assumptions and unresolved compliance issues instead of inventing evidence.
+| Skill | Purpose | Invoke with |
+| --- | --- | --- |
+| [Craft Conversion Copy](craft-conversion-copy/) | Write, adapt, teach, and audit persuasive copy while separating verified evidence from unsupported claims. | `$craft-conversion-copy` |
+| [Email Design](email-design/) | Build responsive, accessible HTML email templates for major email clients, including Outlook. | `$email-design` |
+| [Email Sequence](email-sequence/) | Plan and write complete lifecycle and campaign sequences with timing, segmentation, tests, and compliance notes. | `$email-sequence` |
 
 ## Install with Codex
 
-Ask Codex:
+Ask Codex to install a skill from its GitHub folder.
+
+### Craft Conversion Copy
 
 ```text
-Use $skill-installer to install the skill from:
+Use $skill-installer to install:
 https://github.com/johncistency/skills-repo/tree/main/craft-conversion-copy
 ```
 
-Restart Codex after installation if the skill does not appear immediately.
+### Email Design
+
+```text
+Use $skill-installer to install:
+https://github.com/johncistency/skills-repo/tree/main/email-design
+```
+
+### Email Sequence
+
+```text
+Use $skill-installer to install:
+https://github.com/johncistency/skills-repo/tree/main/email-sequence
+```
+
+Restart Codex if newly installed skills do not appear immediately.
 
 ## Manual installation
 
-Clone the repository, then copy the skill folder into your Codex skills directory.
+Clone the repository and copy the desired folders into the Codex skills directory.
 
 ### macOS or Linux
 
@@ -36,6 +49,8 @@ Clone the repository, then copy the skill folder into your Codex skills director
 git clone https://github.com/johncistency/skills-repo.git
 mkdir -p ~/.codex/skills
 cp -R skills-repo/craft-conversion-copy ~/.codex/skills/
+cp -R skills-repo/email-design ~/.codex/skills/
+cp -R skills-repo/email-sequence ~/.codex/skills/
 ```
 
 ### Windows PowerShell
@@ -44,19 +59,25 @@ cp -R skills-repo/craft-conversion-copy ~/.codex/skills/
 git clone https://github.com/johncistency/skills-repo.git
 New-Item -ItemType Directory -Force "$env:USERPROFILE\.codex\skills" | Out-Null
 Copy-Item -Recurse -Force ".\skills-repo\craft-conversion-copy" "$env:USERPROFILE\.codex\skills\"
+Copy-Item -Recurse -Force ".\skills-repo\email-design" "$env:USERPROFILE\.codex\skills\"
+Copy-Item -Recurse -Force ".\skills-repo\email-sequence" "$env:USERPROFILE\.codex\skills\"
 ```
 
-The installed folder should contain `SKILL.md` directly:
+A correctly installed skill has `SKILL.md` directly inside its folder:
 
 ```text
-~/.codex/skills/craft-conversion-copy/SKILL.md
+~/.codex/skills/
+|-- craft-conversion-copy/
+|   `-- SKILL.md
+|-- email-design/
+|   `-- SKILL.md
+`-- email-sequence/
+    `-- SKILL.md
 ```
 
-## Use it
+## Usage examples
 
-Invoke the skill explicitly with `$craft-conversion-copy`, or make a request that matches its description.
-
-Examples:
+### Conversion copy
 
 ```text
 Use $craft-conversion-copy to write a landing page for a bookkeeping
@@ -66,80 +87,132 @@ is to book a consultation.
 
 ```text
 Use $craft-conversion-copy to audit this product page. Identify claims
-that need proof, rewrite the weak sections, and check current advertising
+that need proof, rewrite weak sections, and check current advertising
 and accessibility requirements for the United States.
 ```
 
+### HTML email design
+
 ```text
-Use $craft-conversion-copy to adapt this campaign into a welcome email,
-three paid-social ads, an SMS message, and a 30-second video script.
-Keep the offer and proof consistent across every format.
+Use $email-design to build a responsive welcome email for our SaaS
+product. Use our brand colors, include a bulletproof CTA button, support
+dark mode, and make it reliable in Outlook and Gmail.
 ```
 
 ```text
-Use $craft-conversion-copy to teach me how to improve these headlines.
-Explain the principle behind each edit and suggest a useful A/B test.
+Use $email-design to convert this newsletter mockup into production-ready
+HTML for our email service provider.
 ```
 
-## Helpful inputs
+### Email campaigns
 
-The skill can infer minor details, but stronger inputs produce stronger copy:
+```text
+Use $email-sequence to create a seven-email onboarding campaign for new
+trial users. Include two subject-line variants, preview text, timing,
+segmentation notes, and the activation goal for each email.
+```
 
-- objective and primary call to action;
-- audience and awareness level;
-- offer, price, terms, guarantee, and differentiator;
-- verified product facts, research, testimonials, and performance data;
-- channel, placement, geography, jurisdiction, and length constraints;
-- brand voice, prohibited language, and required disclosures.
+```text
+Use $email-sequence to write a three-message cart-abandonment sequence
+without inventing discounts, testimonials, or scarcity.
+```
 
-When important evidence is missing, the skill uses explicit placeholders rather than fabricating proof, results, testimonials, urgency, or scarcity.
+## Use the skills together
+
+The three skills cover different layers of the same campaign:
+
+1. Use `$email-sequence` to define the campaign strategy, cadence, segmentation, and role of each message.
+2. Use `$craft-conversion-copy` to strengthen positioning, proof, offers, and message-level copy.
+3. Use `$email-design` to turn the approved message into responsive, cross-client HTML.
+
+Example:
+
+```text
+Use $email-sequence, $craft-conversion-copy, and $email-design to create
+a five-email welcome campaign. First plan the sequence, then audit and
+refine the copy, and finally produce the responsive HTML templates.
+Keep the offer, proof, voice, and CTA consistent across every email.
+```
+
+## Skill details
+
+### Craft Conversion Copy
+
+Supports landing pages, sales pages, emails, ads, social posts, scripts, product pages, print, direct mail, out-of-home, SMS, push notifications, and press releases.
+
+Key behaviors:
+
+- defines the audience, offer, objective, medium, and primary action;
+- separates verified facts, claims needing proof, and voice-only language;
+- chooses a suitable persuasive structure;
+- adapts campaigns across channels instead of merely shortening them;
+- audits copy against durable principles and current official standards;
+- flags unresolved compliance issues rather than inventing evidence.
+
+Its `references/` directory contains playbooks for copywriting principles, channel adaptation, and current-standard verification.
+
+### Email Design
+
+Provides practical patterns for:
+
+- table-based layouts and inline CSS;
+- responsive, fluid-hybrid email structure;
+- Outlook conditional markup and bulletproof buttons;
+- typography, dark mode, accessibility, and image handling;
+- welcome, newsletter, promotional, and transactional templates;
+- preflight and cross-client testing checklists.
+
+HTML email support varies by client. Test production templates with real inboxes or a dedicated email-testing service before sending.
+
+### Email Sequence
+
+Supports:
+
+- welcome, nurture, launch, re-engagement, onboarding, cart-abandonment, and cold-outreach sequences;
+- subject lines, preview text, full body copy, CTA, timing, and message goals;
+- behavioral and lifecycle segmentation;
+- prioritized A/B testing plans;
+- metrics and implementation notes;
+- CAN-SPAM, GDPR, and CASL reminders.
+
+Benchmarks and regulations can change. Verify current metrics and legal requirements for the relevant audience and jurisdiction before launch.
 
 ## Repository structure
 
 ```text
-craft-conversion-copy/
-├── SKILL.md
-├── agents/
-│   └── openai.yaml
-└── references/
-    ├── current-standards.md
-    ├── handbook-principles.md
-    └── medium-playbook.md
+skills-repo/
+|-- craft-conversion-copy/
+|   |-- SKILL.md
+|   |-- agents/openai.yaml
+|   `-- references/
+|-- email-design/
+|   |-- SKILL.md
+|   `-- agents/openai.yaml
+|-- email-sequence/
+|   |-- SKILL.md
+|   `-- agents/openai.yaml
+|-- LICENSE
+`-- README.md
 ```
-
-- `SKILL.md` contains the core workflow and triggering description.
-- `agents/openai.yaml` provides Codex interface metadata.
-- `references/handbook-principles.md` covers research, frameworks, proof, offers, and editing.
-- `references/medium-playbook.md` covers channel-specific adaptation.
-- `references/current-standards.md` guides live verification against official sources.
-
-## Current-standard checks
-
-Rules for advertising, email, search, accessibility, disclosures, and platform distribution can change. For publication-ready work, allow the agent to browse and ask it to state:
-
-- the date checked;
-- the platform, market, and jurisdiction;
-- the official sources consulted;
-- unresolved legal, policy, or accessibility issues.
-
-The skill provides a structured review, not legal advice or a guarantee of platform approval.
 
 ## Updating
 
-Pull the latest repository changes and replace the installed folder:
+Pull the latest changes, then copy the desired skill folders over the installed versions:
 
 ```bash
 git -C skills-repo pull
-rm -rf ~/.codex/skills/craft-conversion-copy
 cp -R skills-repo/craft-conversion-copy ~/.codex/skills/
+cp -R skills-repo/email-design ~/.codex/skills/
+cp -R skills-repo/email-sequence ~/.codex/skills/
 ```
 
 On Windows PowerShell:
 
 ```powershell
 git -C .\skills-repo pull
-Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\skills\craft-conversion-copy"
 Copy-Item -Recurse -Force ".\skills-repo\craft-conversion-copy" "$env:USERPROFILE\.codex\skills\"
+Copy-Item -Recurse -Force ".\skills-repo\email-design" "$env:USERPROFILE\.codex\skills\"
+Copy-Item -Recurse -Force ".\skills-repo\email-sequence" "$env:USERPROFILE\.codex\skills\"
 ```
 
 ## License
